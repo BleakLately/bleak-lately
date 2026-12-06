@@ -8,8 +8,10 @@
 body{
     background-color: #F7F4EF;
     background-image: url("images.webp");
-    background-repeat: repeat;
-    background-size: 700px auto;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
 
     color: #2B2A28;
     font-family: "Inter", sans-serif;
